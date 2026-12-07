@@ -1,6 +1,5 @@
 import {applyAJFLicense,defineAJFElements} from '@ajf/ui';
 
-/** Keep the entire AJF application closed until the deployment grants access. */
 export async function startCatalog(mount: () => void, development: boolean) {
   let mounted = false;
   let locked = false;
@@ -39,7 +38,6 @@ export async function startCatalog(mount: () => void, development: boolean) {
     } catch { lock(); }
   }
   await check();
-  // Refresh after renewal to restart the framework in a clean application shell.
   if (mounted) {
     setInterval(check,30000);
     document.addEventListener('visibilitychange',() => { if (!document.hidden) void check(); });

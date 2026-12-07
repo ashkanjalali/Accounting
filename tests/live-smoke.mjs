@@ -1,4 +1,3 @@
-// Run against a local, disposable ledger. This test posts one real journal.
 import assert from 'node:assert/strict';
 import {randomUUID} from 'node:crypto';
 import {setTimeout as delay} from 'node:timers/promises';

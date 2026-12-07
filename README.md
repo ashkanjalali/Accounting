@@ -10,13 +10,14 @@ Install Docker Desktop with Linux containers. The initial build downloads contai
 .\tools\start.ps1 -OwnerZip "$env:USERPROFILE\Downloads\AJF-Complete-Owner(1).zip"
 ```
 
-Open **http://localhost:8080** when the containers are running. The PowerShell script reads the signed build grant from your archive. The web build uses it as a BuildKit secret. The original signed runtime grant, public verifier and framework notices are included. Keep the owner grant in your private workspace. Renew the signed grants with the AJF owner when their term ends.
+Open **http://localhost:8080** when the containers are running. The PowerShell script restores the signed build and runtime grants from your archive into Git-ignored paths. The web build uses it as a BuildKit secret. The repository includes the public verifier and framework notices. Keep the owner grant in your private workspace. Renew the signed grants with the AJF owner when their term ends.
 
 On Linux or macOS, from the project root:
 
 ```sh
-mkdir -p owner-local
+mkdir -p owner-local deploy/public
 unzip -p "/path/to/AJF-Complete-Owner(1).zip" AJF-Framework/owner-local/build-grant.json > owner-local/build-grant.json
+unzip -p "/path/to/AJF-Complete-Owner(1).zip" AJF-Framework/deploy/public/ajf-license.json > deploy/public/ajf-license.json
 docker compose up --build -d
 ```
 
@@ -55,7 +56,7 @@ The publisher locks pending outbox rows in batches and deletes them after Kafka 
 
 ## Development and verification
 
-Use Node 22.12+ in the 22.x line and the .NET 10 SDK for local builds. From the project root, after extracting the grant:
+Use Node 22.12+ in the 22.x line and the .NET 10 SDK for local builds. From the project root, after extracting both grants:
 
 ```sh
 npm ci

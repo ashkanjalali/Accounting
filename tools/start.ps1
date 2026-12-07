@@ -5,10 +5,13 @@ Set-Location (Join-Path $PSScriptRoot '..')
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $archive = [IO.Compression.ZipFile]::OpenRead($archivePath)
 try {
-    $grant = $archive.GetEntry('AJF-Framework/owner-local/build-grant.json')
-    if (-not $grant) { throw 'Choose the AJF Complete Owner ZIP.' }
-    $dir = New-Item -ItemType Directory -Force owner-local
-    [IO.Compression.ZipFileExtensions]::ExtractToFile($grant, (Join-Path $dir.FullName 'build-grant.json'), $true)
+    foreach ($path in @('owner-local/build-grant.json', 'deploy/public/ajf-license.json')) {
+        $entry = $archive.GetEntry("AJF-Framework/$path")
+        if (-not $entry) { throw "Missing $path. Choose the AJF Complete Owner ZIP." }
+        $target = Join-Path (Get-Location).Path $path
+        [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($target)) | Out-Null
+        [IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $target, $true)
+    }
 } finally { $archive.Dispose() }
 docker compose up --build -d
 exit $LASTEXITCODE

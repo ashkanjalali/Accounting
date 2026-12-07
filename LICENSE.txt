@@ -8,5 +8,4 @@ ends 1 December 2027 at 00:00 UTC. Continued use after expiry requires a
 renewed grant from Ashkan Jalali Farahani. Keep this notice with framework
 copies. A renewal identifies its own start and exclusive expiry in UTC.
 
-This notice covers the owner's AJF Framework code. The supplied Irancell fonts,
-third-party packages and container contents retain their respective terms.
+This notice covers the owner's AJF Framework code. The supplied third-party packages and container contents retain their respective terms.
