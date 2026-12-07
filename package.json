@@ -1,0 +1,1 @@
+{"name":"ajf-accounting","version":"1.0.0","private":true,"type":"module","workspaces":["libs/ui"],"scripts":{"build:web":"nx build accounting-web","build":"nx run-many -t build -p accounting-web ledger reports","test":"node --test tests/*.test.mjs","smoke":"node tests/live-smoke.mjs"},"devDependencies":{"nx":"21.2.2","vite":"6.3.5"}}

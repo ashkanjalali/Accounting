@@ -1,0 +1,1 @@
+export const publicKeyHex = '5f1b531f4052fcf66f2edcbc192041d2c0588f1fe35d24870f4ec8b882f8a465';

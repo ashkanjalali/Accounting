@@ -1,0 +1,7 @@
+owner-local
+node_modules
+dist
+.nx
+**/obj
+**/bin
+.git

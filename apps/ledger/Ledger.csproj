@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="Grpc.AspNetCore" Version="2.71.0" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.0" />
+    <PackageReference Include="Google.Protobuf" Version="3.31.1" />
+    <PackageReference Include="Grpc.Tools" Version="2.71.0" PrivateAssets="All" />
+    <PackageReference Include="Confluent.Kafka" Version="2.10.1" />
+    <Protobuf Include="../../libs/contracts/Accounting.proto" GrpcServices="Server" />
+    <Compile Include="../../libs/contracts/Events.cs" />
+  </ItemGroup>
+</Project>

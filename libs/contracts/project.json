@@ -1,0 +1,6 @@
+{
+  "name": "contracts",
+  "root": "libs/contracts",
+  "implicitDependencies": [],
+  "targets": {}
+}

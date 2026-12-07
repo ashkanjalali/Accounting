@@ -1,0 +1,34 @@
+{
+  "name": "accounting-web",
+  "root": "apps/web",
+  "implicitDependencies": [
+    "ui"
+  ],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "vite build apps/web --outDir ../../dist/web --emptyOutDir"
+      },
+      "outputs": [
+        "{workspaceRoot}/dist/web"
+      ],
+      "dependsOn": [
+        "authorize"
+      ],
+      "inputs": [
+        "default",
+        "^default",
+        "{workspaceRoot}/libs/showcase/src/start.ts",
+        "{workspaceRoot}/package-lock.json"
+      ]
+    },
+    "authorize": {
+      "executor": "nx:run-commands",
+      "cache": false,
+      "options": {
+        "command": "node tools/require-build.mjs"
+      }
+    }
+  }
+}

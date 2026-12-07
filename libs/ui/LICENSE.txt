@@ -1,0 +1,12 @@
+AJF Framework — annual use license
+Copyright © 2026 Ashkan Jalali Farahani, owner of the AJF Framework.
+
+The owner permits the recipient to use, integrate, test, adapt and deploy the
+AJF Framework in applications during the term of the accompanying
+owner-signed grant. The initial term begins 1 December 2026 at 00:00 UTC and
+ends 1 December 2027 at 00:00 UTC. Continued use after expiry requires a
+renewed grant from Ashkan Jalali Farahani. Keep this notice with framework
+copies. A renewal identifies its own start and exclusive expiry in UTC.
+
+This notice covers the owner's AJF Framework code. The supplied Irancell fonts,
+third-party packages and container contents retain their respective terms.

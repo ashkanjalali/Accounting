@@ -1,0 +1,1 @@
+{"defaultBase":"main","targetDefaults":{"build":{"cache":true,"inputs":["default","^default","{workspaceRoot}/Directory.Build.props","{workspaceRoot}/package-lock.json"]}}}

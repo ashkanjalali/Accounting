@@ -1,0 +1,18 @@
+syntax = "proto3";
+option csharp_namespace = "Accounting.Rpc";
+package accounting.v1;
+service Ledger {
+  rpc Post (PostRequest) returns (Receipt);
+  rpc CreateAccount (Account) returns (Account);
+  rpc Accounts (Empty) returns (AccountList);
+  rpc Journal (PageRequest) returns (JournalPage);
+}
+message Empty {}
+message Account { string code = 1; string name = 2; string category = 3; }
+message AccountList { repeated Account items = 1; }
+message Posting { string account = 1; int64 debit = 2; int64 credit = 3; }
+message PostRequest { string request_id = 1; string date = 2; string memo = 3; repeated Posting lines = 4; }
+message Receipt { int64 number = 1; }
+message PageRequest { int64 before = 1; }
+message JournalEntry { int64 number = 1; string date = 2; string memo = 3; repeated Posting lines = 4; }
+message JournalPage { repeated JournalEntry entries = 1; }

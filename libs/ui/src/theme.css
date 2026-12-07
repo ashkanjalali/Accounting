@@ -1,0 +1,109 @@
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url('./fonts/Irancell-ExtraLight.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('./fonts/Irancell-Light.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/Irancell-Regular.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('./fonts/Irancell-Medium.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/Irancell-SemiBold.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/Irancell-Bold.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('./fonts/Irancell-ExtraBold.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('./fonts/Irancell-Black.woff2') format('woff2');
+}
+@font-face {
+  font-family: Irancell;
+  font-style: normal;
+  font-weight: 950;
+  font-display: swap;
+  src: url('./fonts/Irancell-ExtraBlack.woff2') format('woff2');
+}
+
+:root,
+[data-ajf-theme='cobalt'] {
+  --ajf-font: Irancell, system-ui, sans-serif;
+  --ajf-ink: #102342;
+  --ajf-muted: #506184;
+  --ajf-line: #d3dff2;
+  --ajf-accent: #204ed3;
+  --ajf-focus: #3267ee;
+  --ajf-tint: #edf3ff;
+  --ajf-surface: #fff;
+  --ajf-canvas: #f7f9ff;
+  --ajf-deep: #10285d;
+}
+[data-ajf-theme='sky'] {
+  --ajf-accent: #006692;
+  --ajf-focus: #007caf;
+  --ajf-tint: #e4f6ff;
+  --ajf-canvas: #f5fbff;
+  --ajf-line: #c7e0ef;
+  --ajf-deep: #123e5e;
+}
+[data-ajf-theme='indigo'] {
+  --ajf-accent: #503dbb;
+  --ajf-focus: #6150d5;
+  --ajf-tint: #efedff;
+  --ajf-canvas: #f9f8ff;
+  --ajf-line: #dcd8ef;
+  --ajf-deep: #312763;
+}
+[data-ajf-theme='navy'] {
+  color-scheme: dark;
+  --ajf-ink: #edf3ff;
+  --ajf-muted: #b1c2df;
+  --ajf-line: #364765;
+  --ajf-accent: #466acc;
+  --ajf-focus: #94b6ff;
+  --ajf-tint: #223557;
+  --ajf-surface: #182742;
+  --ajf-canvas: #101c31;
+  --ajf-deep: #0b152a;
+}
+:where(body) {
+  font-family: var(--ajf-font);
+  color: var(--ajf-ink);
+}

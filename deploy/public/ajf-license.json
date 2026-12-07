@@ -1,0 +1,9 @@
+{
+  "payload": {
+    "product": "ajf-ui",
+    "owner": "Ashkan Jalali Farahani",
+    "validFrom": "2026-12-01T00:00:00.000Z",
+    "expiresAt": "2027-12-01T00:00:00.000Z"
+  },
+  "signature": "efd36c43a159d30f16bbc21e35a8fd8f219aa4ee35bdf28165baaa1434d10fd039bd780a3a0a9f6d815ededf81578172603359e7bc200aa294a1d7f1112a9c0a"
+}
